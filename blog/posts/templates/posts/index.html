@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+       {% block title %}ABlog{% endblock %}
+
+        
+
+        {% block body %}
+       
+        <a href={% url 'newPost' %}><h4>Create New Post</h4></a>
+
+        <h1 class="my-3">Latest</h1>
+
+        <div class="row">
+
+
+            {% for post in posts %}
+                {% include 'posts/includes/postcard.html' %}
+            {% endfor %}
+
+            
+        </div>
+       
+        {% endblock  %}
